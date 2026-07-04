@@ -61,7 +61,7 @@ const Footer = () => {
               </li>
               <li>
                 <FiMail className="contact-icon" />
-                <a href="mailto:info@aposaman.com">info@aposaman.com</a>
+                <a href="mailto:info@amanparties.ae">info@amanparties.ae</a>
               </li>
             </ul>
           </div>

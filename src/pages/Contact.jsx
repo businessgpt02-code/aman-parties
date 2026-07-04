@@ -34,7 +34,7 @@ const Contact = () => {
               >
                 <div className="info-block">
                   <span>General Inquiries</span>
-                  <a href="mailto:info@aposaman.com">info@aposaman.com</a>
+                  <a href="mailto:info@amanparties.ae">info@amanparties.ae</a>
                 </div>
                 
                 <div className="info-block mt-4">
